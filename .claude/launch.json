@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Heavenly Bites",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "3901", "."],
+      "port": 3901
+    }
+  ]
+}
